@@ -98,6 +98,17 @@ footer .fname{font-weight:700;color:var(--deep);font-size:1.15rem}
 .qr-card{background:#fff;border-radius:22px;box-shadow:0 3px 14px rgba(20,60,35,.08);padding:1.6rem;max-width:420px;margin:0 auto}
 .qr-card img{width:100%;max-width:320px;height:auto;border-radius:16px;border:2px solid #bfe3c6}
 .qr-card figcaption{color:#4c6152;margin-top:.7rem}
+
+.quality-title{text-align:center;font-size:1.35rem;margin:2rem 0 1rem}
+.quality-title.maroon-t{color:var(--maroon)} .quality-title.green-t{color:var(--teal)}
+.quality-grid{display:grid;grid-template-columns:1fr;gap:.8rem;max-width:980px;margin:0 auto}
+@media(min-width:640px){.quality-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1024px){.quality-grid{grid-template-columns:repeat(3,1fr)}}
+.q-item{background:#fff;border-radius:14px;box-shadow:0 3px 14px rgba(20,60,35,.08);padding:.85rem 1rem;border-left:5px solid var(--green)}
+.q-seasonal .q-item{border-left-color:var(--maroon)}
+.q-item strong{display:block;font-size:1.08rem;line-height:1.45}
+.q-seasonal .q-item strong{color:var(--maroon)} .q-regular .q-item strong{color:var(--deep)}
+.q-item span{color:#43564a;font-size:.98rem}
 </style>
 </head>
 <body>
@@ -171,6 +182,37 @@ footer .fname{font-weight:700;color:var(--deep);font-size:1.15rem}
     <li><strong>হোম ডেলিভারির সুব্যবস্থা</strong> — অর্ডার করলেই বাসায় পৌঁছে যাবে।</li>
     <li><strong>বিক্রিত পণ্য ফেরত নেওয়া হয়</strong> — মানে সন্তুষ্ট না হলে নিশ্চিন্তে ফেরত দিন।</li>
   </ul></div>
+  <h3 class="quality-title maroon-t">মৌসুমী পণ্যের মান</h3>
+  <div class="quality-grid q-seasonal">
+    <div class="q-item"><strong>খেজুরের কাঁচা রস</strong><span>শীতের ভোরে গাছ থেকে নামানো ফ্রেশ রস, প্রি-অর্ডারে টাটকা পৌঁছে দেওয়া হয়।</span></div>
+    <div class="q-item"><strong>রাব</strong><span>হাইড্রোজেনমুক্ত — খাঁটি রস জ্বাল দিয়ে তৈরি, কোনো ক্ষতিকর উপাদান ছাড়াই।</span></div>
+    <div class="q-item"><strong>ঝোলা গুড়</strong><span>হাইড্রোজেনমুক্ত খাঁটি খেজুরের ঝোলা গুড়, পিঠা-পায়েসের জন্য সেরা মানের।</span></div>
+    <div class="q-item"><strong>পাটালি গুড়</strong><span>ঐতিহ্যবাহী পদ্ধতিতে তৈরি হাইড্রোজেনমুক্ত পাটালি, খাঁটি রসের আসল স্বাদ।</span></div>
+    <div class="q-item"><strong>আম</strong><span>মৌসুমে বাগানের বাছাই করা সেরা আম, টাটকা ও যত্নে পৌঁছে দেওয়া হয়।</span></div>
+    <div class="q-item"><strong>লিচু</strong><span>মৌসুমে টাটকা লিচু, বাছাই করে প্রি-অর্ডারে দেওয়া হয়।</span></div>
+    <div class="q-item"><strong>নদীর রূপালী ইলিশ</strong><span>মৌসুম অনুযায়ী নদীর তাজা রূপালী ইলিশ, যত্নে হোম ডেলিভারি করা হয়।</span></div>
+    <div class="q-item"><strong>বিদেশী ফল</strong><span>মৌসুম অনুযায়ী বাছাই করা নানা বিদেশী ফল, টাটকা মানের দিকে বিশেষ যত্ন।</span></div>
+  </div>
+  <h3 class="quality-title green-t">আরও পাবেন — পণ্যের মান</h3>
+  <div class="quality-grid q-regular">
+    <div class="q-item"><strong>গরুর খাঁটি দুধ</strong><span>প্রি-অর্ডারে টাটকা খাঁটি দুধ, খাঁটি মানের ব্যাপারে বিশেষ যত্ন।</span></div>
+    <div class="q-item"><strong>খাঁটি মধু</strong><span>খাঁটি ও প্রাকৃতিক মধু — মানের ব্যাপারে কোনো আপস নয়।</span></div>
+    <div class="q-item"><strong>প্রিমিয়াম খেজুর</strong><span>Medjool, Mabroom, Ajwa, Kalmi-সহ প্রিমিয়াম জাতের বাছাই করা খেজুর।</span></div>
+    <div class="q-item"><strong>হানি নাটস</strong><span>খাঁটি মধুতে ভেজানো বাছাই করা বাদামের মিশ্রণ।</span></div>
+    <div class="q-item"><strong>ড্রাই নাটস</strong><span>কাঠ বাদাম, কাজু বাদাম, পেস্তা বাদাম, চিনা বাদাম, দেশি বাদাম — বাছাই করা মানের।</span></div>
+    <div class="q-item"><strong>কিসমিস</strong><span>মিষ্টি ও পুষ্টিকর, বাছাই করা ভালো মানের কিসমিস।</span></div>
+    <div class="q-item"><strong>পাম্পকিন সিড</strong><span>খাঁটি ও প্রাকৃতিক, পরিষ্কার-পরিচ্ছন্নভাবে প্যাক করা।</span></div>
+    <div class="q-item"><strong>চিয়া সিড</strong><span>খাঁটি ও প্রাকৃতিক চিয়া সিড, মানের যত্নে সংগ্রহ করা।</span></div>
+    <div class="q-item"><strong>লাল চিনি</strong><span>আখের লাল চিনি, প্রাকৃতিক মানের দিকে যত্ন রেখে দেওয়া হয়।</span></div>
+    <div class="q-item"><strong>খাঁটি গাওয়া ঘি</strong><span>ঘরে তৈরি গাওয়া ঘি — খাঁটি, সুগন্ধি ও যত্নে বানানো।</span></div>
+    <div class="q-item"><strong>খাঁটি সরিষার তেল</strong><span>খাঁটি সরিষার তেল, ঝাঁঝালো আসল ঘ্রাণ ও মানের যত্ন।</span></div>
+    <div class="q-item"><strong>কালোজিরা তেল</strong><span>খাঁটি কালোজিরার তেল, মানের ব্যাপারে বিশেষ যত্ন।</span></div>
+    <div class="q-item"><strong>জয়তুন তেল</strong><span>খাঁটি জয়তুন (অলিভ) তেল, ভালো মানের বাছাই করা।</span></div>
+    <div class="q-item"><strong>হোমমেইড আচার</strong><span>ঘরে তৈরি নানা আচার, ঘরোয়া স্বাদ ও যত্নে বানানো।</span></div>
+    <div class="q-item"><strong>বিটরুট পাউডার</strong><span>প্রাকৃতিক বিটরুট পাউডার, পরিষ্কারভাবে তৈরি ও প্যাক করা।</span></div>
+    <div class="q-item"><strong>জাফরান</strong><span>খাঁটি জাফরান — অল্পতেই আসল রং ও ঘ্রাণ।</span></div>
+    <div class="q-item"><strong>নারিকেল চিড়া</strong><span>মচমচে নারিকেল চিড়া, টাটকা ও যত্নে তৈরি।</span></div>
+  </div>
 </div></section>
 
 <section class="green" aria-labelledby="review-title"><div class="wrap">
